@@ -3,7 +3,7 @@
  *
  * These interfaces are intentionally flat and readable so a new contributor
  * can open a data file, see the shape of one object, and immediately know
- * how to add another. See docs/04-Content-and-Search-System.md for the full
+ * how to add another. See docs/CONTENT_GUIDE.md for the full
  * contributor guide.
  */
 

@@ -5,7 +5,7 @@ import type { Youtuber } from "../types";
  * To add a channel: copy any object below, give it a unique `id`, fill in
  * the fields, and drop its avatar image into public/images/youtubers/.
  * That's it - no other file needs to change. See
- * docs/04-Content-and-Search-System.md for the full contributor guide.
+ * docs/CONTENT_GUIDE.md for the full contributor guide.
  */
 
 export const youtubers: Youtuber[] = [
